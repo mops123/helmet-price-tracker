@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ціни EXO-Tech II Carbon</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .best { font-size: 2rem; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: 6px 4px; border-bottom: 1px solid #8884; vertical-align: top; }
+  td:first-child { white-space: nowrap; }
+  svg { width: 100%; height: 180px; } .muted { opacity: .65; font-size: .85rem; }
+</style>
+<h1>Scorpion EXO-Tech II Carbon, розмір M</h1>
+<div id="summary">Завантаження…</div>
+<h2>Найнижча ціна в часі</h2>
+<div id="chart"></div>
+<h2>Пропозиції зараз</h2>
+<table id="offers"></table>
+<h2>Не вдалося перевірити</h2>
+<ul id="failed" class="muted"></ul>
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, text) => { const e = document.createElement(tag); if (text != null) e.textContent = text; return e; };
+const link = (text, url) => { const a = el("a", text); if (/^https:\/\//.test(url)) a.href = url; return a; };
+const date = (s) => new Date(s).toLocaleDateString("uk-UA");
+
+function chart(points) {
+  if (points.length < 2) return el("p", "Графік з'явиться після кількох перевірок.");
+  const ns = "http://www.w3.org/2000/svg";
+  const xs = points.map((p) => Date.parse(p.at)), ys = points.map((p) => p.price);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 700 180");
+  const line = document.createElementNS(ns, "polyline");
+  line.setAttribute("points", points.map((p, i) =>
+    `${5 + 690 * (xs[i] - x0) / (x1 - x0 || 1)},${y1 === y0 ? 90 : 160 - 140 * (p.price - y0) / (y1 - y0)}`).join(" "));
+  line.setAttribute("fill", "none"); line.setAttribute("stroke", "#e8590c"); line.setAttribute("stroke-width", "3");
+  svg.append(line);
+  const box = el("div");
+  box.append(svg, el("div", `${date(x0)} – ${date(x1)} · від ${y0.toFixed(2)} € до ${y1.toFixed(2)} €`));
+  return box;
+}
+
+fetch("data.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(); return r.json(); }).then((d) => {
+  const s = $("summary"); s.textContent = "";
+  if (d.record) {
+    const p = el("div", `${d.record.price.toFixed(2)} €`); p.className = "best";
+    const where = el("div", `Рекорд від ${date(d.record.at)}: `); where.append(link(d.record.shop, d.record.url));
+    s.append(p, where);
+  }
+  const u = el("div", `Оновлено: ${new Date(d.updated).toLocaleString("uk-UA")}`); u.className = "muted"; s.append(u);
+  $("chart").append(chart(d.history));
+  for (const o of d.current) {
+    const tr = el("tr"), shop = el("td"); shop.append(link(o.shop, o.url));
+    tr.append(el("td", `${o.price.toFixed(2)} €`), shop,
+      el("td", o.name.split("|")[0] + (o.sizeM === "yes" ? "" : " (M: перевірити)") + (o.condition === "new" ? "" : ` · ${o.condition}`)));
+    $("offers").append(tr);
+  }
+  for (const f of d.failed) { const li = el("li"); li.append(link(f.shop, f.url), `: ${f.error}`); $("failed").append(li); }
+}).catch(() => { $("summary").textContent = "Даних ще немає. Запустіть workflow track-prices."; });
+</script>
+</html>

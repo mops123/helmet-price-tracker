@@ -1,0 +1,10 @@
+[
+  { "shop": "Champion Helmets", "country": "NL", "url": "https://www.championhelmets.com/de/scorpion-exo-tech-2-carbon-solid-black.html", "discover": "exo-tech-2-(onyx-)?carbon-[a-z-]+\\.html$" },
+  { "shop": "Scorpion-Helme.com", "country": "DE", "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/", "discover": "/exo-tech-ii-carbon/\\d+/", "listingOnly": true },
+  { "shop": "Helmonline", "country": "AT", "url": "https://www.helmonline.at/scorpion-exo-tech-ii-carbon-solid-matt-schwarz.html" },
+  { "shop": "Helmonline", "country": "AT", "url": "https://www.helmonline.at/scorpion-exo-tech-ii-carbon-solid-schwarz.html" },
+  { "shop": "Biker Outfit", "country": "NL", "url": "https://www.bikeroutfit.nl/en/scorpion-exo-tech-2-carbon-solid.html" },
+  { "shop": "Motostorm", "country": "IT", "url": "https://www.motostorm.it/en/helmets/modular-helmets/scorpion-exo-tech-2-carbon-helmet-black.html" },
+  { "shop": "Passione2Ruote", "country": "IT", "url": "https://www.passione2ruote.com/prodotto/casco-modulare-moto-reversibile-scorpion-exo-tech-ii-carbon-glossy-helmet/" },
+  { "shop": "Motoblouz", "country": "FR", "url": "https://www.motoblouz.com/vente-casque-modulable-scorpion-exo-exo-tech-ii-carbon-solid-mat-442381.html" }
+]
