@@ -5,6 +5,13 @@
   { "shop": "Helmonline", "country": "AT", "url": "https://www.helmonline.at/scorpion-exo-tech-ii-carbon-solid-schwarz.html" },
   { "shop": "Biker Outfit", "country": "NL", "url": "https://www.bikeroutfit.nl/en/scorpion-exo-tech-2-carbon-solid.html" },
   { "shop": "Motostorm", "country": "IT", "url": "https://www.motostorm.it/en/helmets/modular-helmets/scorpion-exo-tech-2-carbon-helmet-black.html" },
-  { "shop": "Passione2Ruote", "country": "IT", "url": "https://www.passione2ruote.com/prodotto/casco-modulare-moto-reversibile-scorpion-exo-tech-ii-carbon-glossy-helmet/" },
-  { "shop": "Motoblouz", "country": "FR", "url": "https://www.motoblouz.com/vente-casque-modulable-scorpion-exo-exo-tech-ii-carbon-solid-mat-442381.html" }
+  { "shop": "Maxxess", "country": "FR", "url": "https://www.maxxess.fr/produit/scorpion-casque-exo-tech-ii-carbon-solid-84764273" },
+  { "shop": "Bikeroutfit.de", "country": "DE", "url": "https://www.bikeroutfit.de/scorpion-exo-tech-ii-carbon-helm.html" },
+  { "shop": "Speedway", "country": "FR", "url": "https://www.speedway.fr/casque-modulable-scorpion", "discover": "casque-scorpion-exo-tech-ii-(carbon|viator|drift|onyx)", "listingOnly": true },
+  { "shop": "Motoblouz.es", "country": "ES", "url": "https://www.motoblouz.es/casco-modular-scorpion-exo-exo-tech-ii-carbon-solid-mate-442381-v.html" },
+  { "shop": "Helmexpress", "country": "DE", "url": "https://www.helmexpress.com/en/scorpion-exo-tech-ii-carbon-solid-klapphelm-129247.html" },
+  { "shop": "Helmexpress", "country": "DE", "url": "https://www.helmexpress.com/en/scorpion-exo-tech-ii-carbon-viator-klapphelm-129246.html" }
+  { "shop": "SVEBU", "country": "DE", "url": "https://svebu.eu/Helme/Klapp/Scorpion/Exo-Tech-II-Carbon/", "discover": "/SCORPION-EXO-TECH-II-CARBON-", "listingOnly": true },
+  { "shop": "Biker-Land", "country": "DE", "url": "https://www.biker-land.de/product/scorpion-exo-tech-ii-carbon-solid-klapphelm/" },
+  { "shop": "Biker-Land", "country": "DE", "url": "https://www.biker-land.de/product/scorpion-exo-tech-ii-carbon-solid-klapphelm-matt/" },
 ]
