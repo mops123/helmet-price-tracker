@@ -75,6 +75,14 @@
       "condition": "new"
     },
     {
+      "shop": "Motostorm",
+      "url": "https://www.motostorm.it/en/helmets/modular-helmets/scorpion-exo-tech-2-carbon-helmet-black.html",
+      "name": "Scorpion Exo Tech 2 Carbon Helmet Black | Scorpion Exo Tech 2 Carbon Helmet Black",
+      "price": 413.9,
+      "sizeM": "yes",
+      "condition": "new"
+    },
+    {
       "shop": "Champion Helmets",
       "url": "https://www.championhelmets.com/de/scorpion-exo-tech-2-carbon-solid-black.html",
       "name": "Scorpion EXO-Tech 2 Carbon SOLID Black | ",
@@ -227,14 +235,6 @@
       "condition": "new"
     },
     {
-      "shop": "Motostorm",
-      "url": "https://www.motostorm.it/en/helmets/modular-helmets/scorpion-exo-tech-2-carbon-helmet-black.html",
-      "name": "Scorpion Exo Tech 2 Carbon Helmet Black | Scorpion Exo Tech 2 Carbon Helmet Black",
-      "price": 459.9,
-      "sizeM": "yes",
-      "condition": "new"
-    },
-    {
       "shop": "Scorpion-Helme.com",
       "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2734/scorpion-exo-tech-ii-carbon-onyx-black",
       "name": "Scorpion EXO-TECH II Carbon ONYX black | Scorpion EXO-TECH II Carbon ONYX black",
@@ -322,7 +322,13 @@
       "price": 390.9,
       "shop": "SVEBU",
       "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
+    },
+    {
+      "at": "2026-12-18T20:36:29.663Z",
+      "price": 390.9,
+      "shop": "SVEBU",
+      "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
     }
   ],
-  "updated": "2026-12-18T12:56:39.228Z"
+  "updated": "2026-12-18T20:36:29.663Z"
 }
