@@ -44,16 +44,16 @@
     },
     {
       "shop": "Scorpion-Helme.com",
-      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2726/scorpion-exo-tech-ii-carbon-solid-matt-black",
-      "name": "Scorpion EXO-TECH II Carbon SOLID matt black | Scorpion EXO-TECH II Carbon SOLID matt black",
+      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2727/scorpion-exo-tech-ii-carbon-solid-black-glossy",
+      "name": "Scorpion EXO-TECH II Carbon SOLID black glossy | Scorpion EXO-TECH II Carbon SOLID black glossy",
       "price": 413.9,
       "sizeM": "unknown",
       "condition": "new"
     },
     {
       "shop": "Scorpion-Helme.com",
-      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2727/scorpion-exo-tech-ii-carbon-solid-black-glossy",
-      "name": "Scorpion EXO-TECH II Carbon SOLID black glossy | Scorpion EXO-TECH II Carbon SOLID black glossy",
+      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2726/scorpion-exo-tech-ii-carbon-solid-matt-black",
+      "name": "Scorpion EXO-TECH II Carbon SOLID matt black | Scorpion EXO-TECH II Carbon SOLID matt black",
       "price": 413.9,
       "sizeM": "unknown",
       "condition": "new"
@@ -340,7 +340,13 @@
       "price": 390.9,
       "shop": "SVEBU",
       "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
+    },
+    {
+      "at": "2026-12-19T19:53:23.704Z",
+      "price": 390.9,
+      "shop": "SVEBU",
+      "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
     }
   ],
-  "updated": "2026-12-19T12:36:15.957Z"
+  "updated": "2026-12-19T19:53:23.704Z"
 }
