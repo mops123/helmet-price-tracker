@@ -43,14 +43,6 @@
       "condition": "new"
     },
     {
-      "shop": "Motoblouz.es",
-      "url": "https://www.motoblouz.es/casco-modular-scorpion-exo-exo-tech-ii-carbon-solid-mate-442381-v.html",
-      "name": "EXO-TECH II CARBON - SOLID MATE | Casco modular Scorpion Exo EXO-TECH II CARBON - SOLID MATE - Negro",
-      "price": 390.9,
-      "sizeM": "unknown",
-      "condition": "new"
-    },
-    {
       "shop": "Scorpion-Helme.com",
       "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2727/scorpion-exo-tech-ii-carbon-solid-black-glossy",
       "name": "Scorpion EXO-TECH II Carbon SOLID black glossy | Scorpion EXO-TECH II Carbon SOLID black glossy",
@@ -293,6 +285,11 @@
       "shop": "Maxxess",
       "url": "https://www.maxxess.fr/produit/scorpion-casque-exo-tech-ii-carbon-solid-84764273",
       "error": "HTTP 403"
+    },
+    {
+      "shop": "Motoblouz.es",
+      "url": "https://www.motoblouz.es/casco-modular-scorpion-exo-exo-tech-ii-carbon-solid-mate-442381-v.html",
+      "error": "HTTP 403"
     }
   ],
   "history": [
@@ -355,7 +352,13 @@
       "price": 390.9,
       "shop": "SVEBU",
       "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
+    },
+    {
+      "at": "2026-12-20T12:31:35.750Z",
+      "price": 390.9,
+      "shop": "SVEBU",
+      "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018"
     }
   ],
-  "updated": "2026-12-20T12:04:39.962Z"
+  "updated": "2026-12-20T12:31:35.750Z"
 }
