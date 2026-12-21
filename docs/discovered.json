@@ -1,7 +1,30 @@
 {
-  "lastRun": "2026-12-18T11:00:33.528Z",
-  "shops": [],
+  "lastRun": "2026-12-21T15:39:08.223Z",
+  "shops": [
+    {
+      "shop": "vespuccinederland.nl",
+      "url": "https://vespuccinederland.nl/products/scorpion-exo-tech-ii-carbon-matt",
+      "added": "2026-12-21T15:39:08.223Z"
+    },
+    {
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html",
+      "added": "2026-12-21T15:39:08.223Z"
+    },
+    {
+      "shop": "la-becanerie.com",
+      "url": "https://www.la-becanerie.com/casque-modulable-scorpion-exo-tech-ii-carbon-drift-noir-argent-bleu.html",
+      "added": "2026-12-21T15:39:08.223Z"
+    },
+    {
+      "shop": "wheelup.es",
+      "url": "https://www.wheelup.es/exo-tech-2-carbon-modular-helmet-solid-black.html",
+      "added": "2026-12-21T15:39:08.223Z"
+    }
+  ],
   "unreadable": [
-    "https://www.motoblouz.com/vente-casque-modulable-scorpion-exo-exo-tech-ii-carbon-solid-442380.html"
+    "https://www.motoblouz.com/vente-casque-modulable-scorpion-exo-exo-tech-ii-carbon-solid-442380.html",
+    "https://www.motoblouz.com/en/sale-modular-helmet-scorpion-exo-exo-tech-ii-carbon-onyx-442378.html",
+    "https://www.motoblouz.com/pl/sprzedaz-kask-szczekowy-scorpion-exo-exo-tech-ii-carbon-onyx-442378.html"
   ]
 }
