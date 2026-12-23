@@ -164,6 +164,14 @@
     },
     {
       "shop": "Scorpion-Helme.com",
+      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2732/scorpion-exo-tech-ii-carbon-viator-black-pink",
+      "name": "Scorpion EXO-TECH II Carbon VIATOR black-pink | Scorpion EXO-TECH II Carbon VIATOR black-pink",
+      "price": 449.9,
+      "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
+      "shop": "Scorpion-Helme.com",
       "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2728/scorpion-exo-tech-ii-carbon-drift-black-silver-blue",
       "name": "Scorpion EXO-TECH II Carbon DRIFT black-silver-blue | Scorpion EXO-TECH II Carbon DRIFT black-silver-blue",
       "price": 449.9,
@@ -182,14 +190,6 @@
       "shop": "Scorpion-Helme.com",
       "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2731/scorpion-exo-tech-ii-carbon-viator-black-silver",
       "name": "Scorpion EXO-TECH II Carbon VIATOR black-silver | Scorpion EXO-TECH II Carbon VIATOR black-silver",
-      "price": 449.9,
-      "sizeM": "unknown",
-      "condition": "new"
-    },
-    {
-      "shop": "Scorpion-Helme.com",
-      "url": "https://www.scorpion-helme.com/on-road/modular-klapp-helme/exo-tech-ii-carbon/2732/scorpion-exo-tech-ii-carbon-viator-black-pink",
-      "name": "Scorpion EXO-TECH II Carbon VIATOR black-pink | Scorpion EXO-TECH II Carbon VIATOR black-pink",
       "price": 449.9,
       "sizeM": "unknown",
       "condition": "new"
@@ -426,7 +426,13 @@
       "price": 358.7,
       "shop": "wheelup.com",
       "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
+    },
+    {
+      "at": "2026-12-23T21:23:56.596Z",
+      "price": 358.7,
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
     }
   ],
-  "updated": "2026-12-23T13:59:11.943Z"
+  "updated": "2026-12-23T21:23:56.596Z"
 }
