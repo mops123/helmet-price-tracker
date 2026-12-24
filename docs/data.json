@@ -8,7 +8,7 @@
     "condition": "new",
     "at": "2026-12-21T15:43:56.993Z"
   },
-  "lastWeekly": "2026-12-17T21:48:11.567Z",
+  "lastWeekly": "2026-12-24T21:26:31.777Z",
   "current": [
     {
       "shop": "wheelup.com",
@@ -56,6 +56,14 @@
       "name": "Casque Scorpion Exo-Tech II Carbon Solid Noir mat | Casque Scorpion Exo-Tech II Carbon Solid Noir mat",
       "price": 390.9,
       "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
+      "shop": "dafy-moto.com",
+      "url": "https://www.dafy-moto.com/casque-exo-tech-ii-carbon-viator-scorpion.html",
+      "name": "SCORPION - Casque Exo-Tech II Carbon Viator Noir / Rose | SCORPION\n        \n    \n    \n        Casque Exo-Tech II Carbon Viator\n    \n    \n        Noir / Rose",
+      "price": 409.92,
+      "sizeM": "yes",
       "condition": "new"
     },
     {
@@ -243,6 +251,14 @@
       "condition": "new"
     },
     {
+      "shop": "motopasionstore.com",
+      "url": "https://motopasionstore.com/de/motorradhelme/185103-scorpionexo-tech-ii-carbon-viator-schwarz-silber.html",
+      "name": "SCORPION EXO-Tech II Carbon Viator schwarz / silber | SCORPION EXO-Tech II Carbon Viator schwarz / silber",
+      "price": 449.91,
+      "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
       "shop": "Biker-Land",
       "url": "https://www.biker-land.de/product/scorpion-exo-tech-ii-carbon-solid-klapphelm/",
       "name": "Scorpion Exo-Tech II Carbon Solid Klapphelm | Scorpion Exo-Tech II Carbon Solid Klapphelm",
@@ -256,6 +272,14 @@
       "name": "Scorpion Exo-Tech II Carbon Solid Klapphelm, matt | Scorpion Exo-Tech II Carbon Solid Klapphelm, matt",
       "price": 459.9,
       "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
+      "shop": "aventurx.com",
+      "url": "https://aventurx.com/en/products/casco-modulare-flip-back-scorpion-exo-tech-ii-carbon-solid",
+      "name": "FLIP-BACK-KLAPPHELM SCORPION EXO-TECH II CARBON SOLID | FLIP-BACK-KLAPPHELM SCORPION EXO-TECH II CARBON SOLID",
+      "price": 459.9,
+      "sizeM": "yes",
       "condition": "new"
     },
     {
@@ -302,6 +326,14 @@
       "shop": "la-becanerie.com",
       "url": "https://www.la-becanerie.com/casque-modulable-scorpion-exo-tech-ii-carbon-drift-noir-argent-bleu.html",
       "name": "Casque modulable Scorpion Exo-Tech II Carbon Drift noir/argent/bleu | Casque modulable Scorpion Exo-Tech II Carbon Drift noir/argent/bleu",
+      "price": 499.9,
+      "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
+      "shop": "canellamoto.it",
+      "url": "https://canellamoto.it/shop/it/caschi-modulari-strada/25820-286077-scorpion-exo-tech-ii-carbon-drift-blacksilverred-glossy.html",
+      "name": "Scorpion Exo-Tech II Carbon Drift - Black/Silver/Red Glossy | Scorpion Exo-Tech II Carbon Drift - Black/Silver/Red Glossy",
       "price": 499.9,
       "sizeM": "unknown",
       "condition": "new"
@@ -438,7 +470,13 @@
       "price": 358.7,
       "shop": "wheelup.com",
       "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
+    },
+    {
+      "at": "2026-12-24T21:26:31.777Z",
+      "price": 358.7,
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
     }
   ],
-  "updated": "2026-12-24T14:01:22.568Z"
+  "updated": "2026-12-24T21:26:31.777Z"
 }
