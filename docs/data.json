@@ -27,6 +27,14 @@
       "condition": "new"
     },
     {
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-solid-black.html",
+      "name": "EXO-TECH 2 Carbon Modular Helmet Solid black | EXO-TECH 2 Carbon Modular Helmet Solid black",
+      "price": 358.7,
+      "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
       "shop": "SVEBU",
       "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018",
       "name": "SCORPION EXO-TECH II CARBON SOLID MATT/SCHWARZ | XS (54) | 168018-XS | SCORPION EXO-TECH II CARBON SOLID MATT/SCHWARZ",
@@ -498,7 +506,13 @@
       "price": 358.7,
       "shop": "wheelup.com",
       "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
+    },
+    {
+      "at": "2026-12-27T20:47:15.539Z",
+      "price": 358.7,
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
     }
   ],
-  "updated": "2026-12-27T13:31:01.582Z"
+  "updated": "2026-12-27T20:47:15.539Z"
 }
