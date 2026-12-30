@@ -35,6 +35,14 @@
       "condition": "new"
     },
     {
+      "shop": "wheelup-moto.de",
+      "url": "https://www.wheelup-moto.de/exo-tech-2-carbon-modular-helmet-solid-black.html",
+      "name": "EXO-TECH 2 Carbon Modular Helmet Solid black | EXO-TECH 2 Carbon Modular Helmet Solid black",
+      "price": 358.7,
+      "sizeM": "unknown",
+      "condition": "new"
+    },
+    {
       "shop": "SVEBU",
       "url": "https://svebu.eu/SCORPION-EXO-TECH-II-CARBON-SOLID-MATT-SCHWARZ/168018",
       "name": "SCORPION EXO-TECH II CARBON SOLID MATT/SCHWARZ | XS (54) | 168018-XS | SCORPION EXO-TECH II CARBON SOLID MATT/SCHWARZ",
@@ -142,6 +150,14 @@
       "shop": "vespuccinederland.nl",
       "url": "https://vespuccinederland.nl/products/scorpion-exo-tech-ii-carbon-matt",
       "name": "Scorpion EXO-TECH II Carbon Matt | Scorpion EXO-TECH II Carbon Matt",
+      "price": 413.91,
+      "sizeM": "yes",
+      "condition": "new"
+    },
+    {
+      "shop": "fc-moto.com",
+      "url": "https://www.fc-moto.com/de-at/p/scorpion-exo-tech-ii-carbon-klapphelm-matt-schwarz-s-55-56-SCP-180-261-10-03",
+      "name": "Scorpion EXO-Tech II Carbon Klapphelm | Scorpion EXO-Tech II Carbon Klapphelm\n                                                                                                                                                                                                    \n                        matt schwarz",
       "price": 413.91,
       "sizeM": "yes",
       "condition": "new"
@@ -536,7 +552,13 @@
       "price": 358.7,
       "shop": "wheelup.com",
       "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
+    },
+    {
+      "at": "2026-12-30T22:16:28.618Z",
+      "price": 358.7,
+      "shop": "wheelup.com",
+      "url": "https://www.wheelup.com/exo-tech-2-carbon-modular-helmet-matt-black.html"
     }
   ],
-  "updated": "2026-12-30T14:30:35.014Z"
+  "updated": "2026-12-30T22:16:28.618Z"
 }
